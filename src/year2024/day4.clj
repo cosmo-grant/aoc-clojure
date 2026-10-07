@@ -1,4 +1,4 @@
-(ns day4
+(ns year2024.day4
   (:require [clojure.java.io :as io]
             [clojure.string :as str]))
 
@@ -25,8 +25,7 @@ MXMXAXMASX")
                   [[0 0] [-1 -1] [-2 -2] [-3 -3]] ;; up-left
                   [[0 0] [1 -1] [2 -2] [3 -3]] ;; down-left
                   [[0 0] [-1 1] [-2 2] [-3 3]] ;; up-right
-                  [[0 0] [1 1] [2 2] [3 3]] ;; down-right
-                  ])
+                  [[0 0] [1 1] [2 2] [3 3]]]) ;; down-right
 
 (def x-mas-deltas [[[-1 -1] [0 0] [1 1]]
                    [[1 -1] [0 0] [-1 1]]])
@@ -36,8 +35,8 @@ MXMXAXMASX")
 (defn v+ [& vs] (apply mapv + vs))
 
 (defn path [base deltas]
-  (mapv v+ (repeat base) deltas)
-  )
+  (mapv v+ (repeat base) deltas))
+
   ;; (map (partial add-componentwise base) deltas))
 
 #_(path  [1 2] [[0 0] [1 0]])

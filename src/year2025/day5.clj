@@ -1,4 +1,4 @@
-(ns day5
+(ns year2025.day5
   (:require
    [clojure.string :as str]))
 
