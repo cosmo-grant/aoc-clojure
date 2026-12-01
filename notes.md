@@ -19,6 +19,7 @@ Lots of cast vec - list issues
 
 Seems to start silently in background.
 Conjure connects to it, which causes issues because bb doesn't understand project structure.
+Stop it doing this!
 
 ## When in doubt, evaluate buffer, not just root expression
 
